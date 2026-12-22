@@ -31,10 +31,24 @@ button {
   cursor: pointer;
 }
 
-#resultado2,
-#resultado3,
-#resultado4 {
+#resultado22,
+#resultado33px,
+#resultado44px {
   padding: 8px;
   border-radius: 6px;
   background-color: #f3fde9;
+  margin: 6px 0;
+}
+
+h2 {
+  color: #2f5e0a;
+}
+
+label {
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+#resultado11 {
+  background-color: #f0f0f0;
 }
