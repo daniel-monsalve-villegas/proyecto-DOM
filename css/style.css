@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #fff;
+}
+
+section {
+  max-width: 480px;
+  margin: 24px auto;
+  padding: 20px;
+  border: 2px solid #89F336;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input[type="text"] {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background-color: #89F336;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#resultado2,
+#resultado3,
+#resultado4 {
+  padding: 8px;
+  border-radius: 6px;
+  background-color: #f3fde9;
+}
