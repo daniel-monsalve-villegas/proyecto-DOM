@@ -52,3 +52,17 @@ label {
 #resultado11 {
   background-color: #f0f0f0;
 }
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #89F336;
+  box-shadow: 0 0 0 3px #e3fbcc;
+}
+
+#resParseInt,
+#resParseFloat,
+#resNumber,
+#resSuma {
+  font-weight: 600;
+  color: #2f5e0a;
+}

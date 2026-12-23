@@ -24,3 +24,23 @@ function registrar() {
 
   document.getElementById("resultado44").textContent = `El aprendiz ${nombre} está inscrito en ${programa}`;
 }
+
+function calcularOperaciones() {
+  let valor1 = document.getElementById("valorUno").value;
+  let valor2 = document.getElementById("valorDos").value;
+
+  let entero1 = parseInt(valor1);
+  let entero2 = parseInt(valor2);
+  document.getElementById("resParseInt").textContent = `parseInt("${valor1}"}) = ${entero1} | parseInt("${valor2}") = ${entero2}`;
+
+  let decimal1 = parseFloat(valor1);
+  let decimal2 = parseFloat(valor2);
+  document.getElementById("resParseFloat").textContent = `parseFloat("${valor1}") = ${decimal1} | parseFloat("${valor2}") = ${decimal2}`;
+
+  let numero1 = Number(valor1);
+  let numero2 = Number(valor2);
+  document.getElementById("resNumber").textContent = `Number("${valor1}") = ${numero1} | Number("${valor2}") = ${numero2}`;
+
+  let suma = decimal1 + decimal2;
+  document.getElementById("resSuma").textContent = `${decimal1} + ${decimal2} = ${suma}`;
+}

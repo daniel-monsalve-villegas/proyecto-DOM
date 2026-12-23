@@ -44,6 +44,28 @@
       <p id="resultado33">Resultado con innerHTML: </p>
       <p id="resultado44">Resultado con textContent:</p>
     </section>
+
+    <section>
+      <form action="">
+        <h3>Tercer Ejercicio DOM: operaciones numéricas</h3>
+        <label for="valorUno">Valor 1: </label>
+        <input type="text" id="valorUno" placeholder="Ej: 15.8">
+
+        <label for="valorDos">Valor 2: </label>
+        <input type="text" id="valorDos" placeholder="Ej: 4.25">
+        <br>
+
+        <button type="button" onclick="calcularOperaciones()">Calcular</button>
+        <button type="reset">Cancelar</button>
+      </form>
+
+      <h2>Resultados</h2>
+
+      <p>Con parseInt(): <span id="resParseInt"></span></p>
+      <p>Con parseFloat(): <span id="resParseFloat"></span></p>
+      <p>Con Number(): <span id="resNumber"></span></p>
+      <p>suma usando parseFloat(): <span id="resSuma"></span></p>
+    </section>
   </main>
 
   <script src="js/script.js"></script>
